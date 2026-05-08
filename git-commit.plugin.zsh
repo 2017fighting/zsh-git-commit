@@ -1,4 +1,4 @@
-local _rev="$(git -C $ZSH rev-parse HEAD 2> /dev/null)"
+local _rev="$(git -C $ZSH/custom/plugins/git-commit rev-parse HEAD 2> /dev/null)"
 if [[ $_rev == $(git config --global --get oh-my-zsh.git-commit-alias 2> /dev/null) ]]; then
   return
 fi
